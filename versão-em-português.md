@@ -15,7 +15,7 @@ Mas para acesso local aos componentes criptográficos através do navegador, voc
 * Aqui você encontra o binário (war) do serviço https://github.com/bluecrystalsign/bluecrystal-signer/blob/master/v1/bin/server/bluc.war
 * Aqui você encontra o fonte do serviço (https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/src/Java%20Server/bluecrystal.ws.tc_1)
 
-Existem 2 componentes importantes para o sucesso desse deploy: arquivo de propriedades [[]]
+Existem 2 componentes importantes para o sucesso desse deploy: [[arquivo de propriedades]] e o [[repositório de AC]]
 
 ## Clientes
 
