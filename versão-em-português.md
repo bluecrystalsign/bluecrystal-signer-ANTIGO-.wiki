@@ -48,8 +48,8 @@ Existem 2 componentes importantes para o sucesso desse deploy: [[arquivo de prop
 * Binario: https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/bin/client/PKCS11
 * Fontes: https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/src/Java%20Applet/blucrystal.applet.pkcs11_1
 * ****Exemplos
-* Assinando no formato ADRB 2.1 https://github.com/bluecrystalsign/bluecrystal-signer/blob/master/v1/src/Java%20Server/bluecrystal.example.web/WebContent/upload_java_pkcs11.html
-* Assinando no formato CMS/PKCS#7 (sem atributos assinados) https://github.com/bluecrystalsign/bluecrystal-signer/blob/master/v1/src/Java%20Server/bluecrystal.example.web/WebContent/upload_java_pkcs11NoSP.html
+* Assinando no formato ADRB 2.1 https://github.com/bluecrystalsign/bluecrystal-signer/blob/master/v1/src/Java%20Server/bluecrystal.example.web/WebContent/upload_java_p11.html
+* Assinando no formato CMS/PKCS#7 (sem atributos assinados) https://github.com/bluecrystalsign/bluecrystal-signer/blob/master/v1/src/Java%20Server/bluecrystal.example.web/WebContent/upload_java_p11NoSP.html
 
 ### DLL MS-CAPI (32 e 64 bits)
 * Suporte a Internet Explorer no Windows
