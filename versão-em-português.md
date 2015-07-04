@@ -18,4 +18,7 @@ Mas para acesso local aos componentes criptográficos através do navegador, voc
 Existem 2 componentes importantes para o sucesso desse deploy: [[arquivo de propriedades]] e o [[repositório de AC]]
 
 ## Clientes
-
+### ActiveX
+### Applet (MS-CAPI)
+### Applet (PKCS#11), 
+### DLL MS-CAPI (32 e 64 bits)
