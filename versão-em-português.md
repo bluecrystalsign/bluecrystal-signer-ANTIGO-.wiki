@@ -26,7 +26,7 @@ Existem 2 componentes importantes para o sucesso desse deploy: [[arquivo de prop
 * Binario: https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/bin/client/CAPI/ActiveX
 * Fontes: https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/src/Visual%20Studio%202013
 
-****Exemplos
+**Exemplos**
 * Assinando no formato ADRB 2.1 https://github.com/bluecrystalsign/bluecrystal-signer/blob/master/v1/src/Java%20Server/bluecrystal.example.web/WebContent/index.html
 * Assinando no formato CMS/PKCS#7 (sem atributos assinados) https://github.com/bluecrystalsign/bluecrystal-signer/blob/master/v1/src/Java%20Server/bluecrystal.example.web/WebContent/upload_activexNoSP.html
 
