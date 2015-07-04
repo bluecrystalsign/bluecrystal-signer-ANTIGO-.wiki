@@ -1,1 +1,0 @@
-Blue Crystal (AGPL3)
