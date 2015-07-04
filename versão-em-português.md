@@ -37,7 +37,8 @@ Existem 2 componentes importantes para o sucesso desse deploy: [[arquivo de prop
 * Utiliza JNA para acesso ao MS-CAPI
 * Binario: https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/bin/client/CAPI/Applet
 * Fontes: https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/src/Java%20Applet/blucrystal.applet.capi_1
-* ****Exemplos
+
+**Exemplos**
 * Assinando no formato ADRB 2.1 https://github.com/bluecrystalsign/bluecrystal-signer/blob/master/v1/src/Java%20Server/bluecrystal.example.web/WebContent/upload_java_capi.html
 * Assinando no formato CMS/PKCS#7 (sem atributos assinados) https://github.com/bluecrystalsign/bluecrystal-signer/blob/master/v1/src/Java%20Server/bluecrystal.example.web/WebContent/upload_java_capiNoSP.html
 
@@ -48,17 +49,16 @@ Existem 2 componentes importantes para o sucesso desse deploy: [[arquivo de prop
 * Exige que o caminho e nome da biblioteca PKCS#11 do token/cartão seja configurada como parâmetros do Applet.
 * Binario: https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/bin/client/PKCS11
 * Fontes: https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/src/Java%20Applet/blucrystal.applet.pkcs11_1
-* ****Exemplos
+
+**Exemplos**
 * Assinando no formato ADRB 2.1 https://github.com/bluecrystalsign/bluecrystal-signer/blob/master/v1/src/Java%20Server/bluecrystal.example.web/WebContent/upload_java_p11.html
 * Assinando no formato CMS/PKCS#7 (sem atributos assinados) https://github.com/bluecrystalsign/bluecrystal-signer/blob/master/v1/src/Java%20Server/bluecrystal.example.web/WebContent/upload_java_p11NoSP.html
 
 ### DLL MS-CAPI (32 e 64 bits)
-* Suporte a Internet Explorer no Windows
-* Pode ser usado sem precisar instalar Java
-* Não precisa baixar 'conteúdo ativo', pois deve ser pre instalado no computador do usuário
-* A instalação pode ser feita centralizadamente pela TI em 'silent mode'
-* Binario: https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/bin/client/CAPI/ActiveX
-* Fontes: https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/src/Visual%20Studio%202013
-* ****Exemplos
-* Assinando no formato CAdES https://github.com/bluecrystalsign/bluecrystal-signer/blob/master/v1/src/Java%20Server/bluecrystal.example.web/WebContent/index.html
-* Assinando no formato CMS/PKCS#7 (sem atributos assinados) https://github.com/bluecrystalsign/bluecrystal-signer/blob/master/v1/src/Java%20Server/bluecrystal.example.web/WebContent/upload_activexNoSP.html
+* Suporte a aplicações desktop (32 e 64 bits) no Windows
+* Pode ser incorporado na própria aplicação
+* Binario: https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/bin/client/CAPI/DLL
+* Fontes: ....
+
+**Exemplos**
+* Assinando no formato CAdES (VB.NET 3.5) https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/doc/ittru%20vb%20Desktop/ittru%20exemplo%20assinar
