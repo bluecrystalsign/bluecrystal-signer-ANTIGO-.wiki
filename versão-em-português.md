@@ -19,6 +19,16 @@ Existem 2 componentes importantes para o sucesso desse deploy: [[arquivo de prop
 
 ## Clientes
 ### ActiveX
+* Suporte a Internet Explorer e Windows
+* Pode ser usado sem precisar instalar Java
+* Não precisa baixar 'conteúdo ativo', pois deve ser pre instalado no computador do usuário
+* A instalação pode ser feita centralizadamente pela TI em 'silent mode'
+* Binario: https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/bin/client/CAPI/ActiveX
+* Fontes: https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/src/Visual%20Studio%202013
+* ****Exemplos
+* Assinando no formato CAdES https://github.com/bluecrystalsign/bluecrystal-signer/blob/master/v1/src/Java%20Server/bluecrystal.example.web/WebContent/index.html
+* Assinando no formato CMS/PKCS#7 (sem atributos assinados) https://github.com/bluecrystalsign/bluecrystal-signer/blob/master/v1/src/Java%20Server/bluecrystal.example.web/WebContent/upload_activexNoSP.html
+
 ### Applet (MS-CAPI)
 ### Applet (PKCS#11), 
 ### DLL MS-CAPI (32 e 64 bits)
