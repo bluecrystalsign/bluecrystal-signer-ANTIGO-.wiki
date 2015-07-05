@@ -7,4 +7,7 @@ Instale o <a href="http://www.oracle.com/technetwork/java/javase/downloads/jdk8-
 * Descompacte o pacote do tomcat
 
 ## Serviço BluC e aplicação exemplo
-Faça o download do <a href="" target="_blank">serviçoç BluC</a> 
+* Faça o download do <a href="https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/bin/server" target="_blank">serviço BluC e do exemplo</a>
+* Copie os 2 arquivos para o diretório 'webapps' dentro da distribuição tomcat
+* No diretório bin execute o script 'startup'
+* acesse a URL ... e siga as instruções 
