@@ -40,7 +40,6 @@ Existem 2 componentes importantes para o sucesso desse deploy: [[arquivo de prop
 * Exige permissão para baixar 'conteúdo ativo'
 * Utiliza JNA para acesso ao MS-CAPI
 * Baixe o <a href="https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/bin/client/CAPI/Applet" target="_blank">binário</a>
-
 * Veja o <a href="https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/src/Java%20Applet/blucrystal.applet.capi_1" target="_blank">fonte</a>
 
 **Exemplos**
@@ -53,18 +52,19 @@ Existem 2 componentes importantes para o sucesso desse deploy: [[arquivo de prop
 * Precisa que o Java esteja instalado no computador do usuário
 * Exige permissão para baixar 'conteúdo ativo'
 * Exige que o caminho e nome da biblioteca PKCS#11 do token/cartão seja configurada como parâmetros do Applet.
-* Binario: https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/bin/client/PKCS11
-* Fontes: https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/src/Java%20Applet/blucrystal.applet.pkcs11_1
+
+* Baixe o <a href="https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/bin/client/PKCS11" target="_blank">binário</a>
+* Veja o <a href="https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/src/Java%20Applet/blucrystal.applet.pkcs11_1" target="_blank">fonte</a>
 
 **Exemplos**
-* Assinando no formato ADRB 2.1 https://github.com/bluecrystalsign/bluecrystal-signer/blob/master/v1/src/Java%20Server/bluecrystal.example.web/WebContent/upload_java_p11.html
-* Assinando no formato CMS/PKCS#7 (sem atributos assinados) https://github.com/bluecrystalsign/bluecrystal-signer/blob/master/v1/src/Java%20Server/bluecrystal.example.web/WebContent/upload_java_p11NoSP.html
+* Assinando no <a href="https://github.com/bluecrystalsign/bluecrystal-signer/blob/master/v1/src/Java%20Server/bluecrystal.example.web/WebContent/upload_java_p11.html" target="_blank">formato ADRB 2.1</a> compativel com o <a href="http://www.iti.gov.br/legislacao/143-icp-brasil/legislacao/790-doc-icp" target="_blank">DOC-ICP-15 da ICP-Brasil</a>
+ * Assinando no <a href="https://github.com/bluecrystalsign/bluecrystal-signer/blob/master/v1/src/Java%20Server/bluecrystal.example.web/WebContent/upload_java_p11NoSP.html" target="_blank">formato CMS/PKCS#7 (sem atributos assinados)</a>
 
 ### DLL MS-CAPI (32 e 64 bits)
 * Suporte a aplicações desktop (32 e 64 bits) no Windows
 * Pode ser incorporado na própria aplicação
-* Binario: https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/bin/client/CAPI/DLL
-* Fontes: ....
+* Baixe o <a href="https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/bin/client/CAPI/DLL" target="_blank">binário</a>
+* Veja o <a href="#" target="_blank">fonte</a>
 
 **Exemplos**
-* Assinando no formato CAdES (VB.NET 3.5) https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/doc/ittru%20vb%20Desktop/ittru%20exemplo%20assinar
+* Assinando no <a href="https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/doc/ittru%20vb%20Desktop/ittru%20exemplo%20assinar" target="_blank">formato ADRB 2.1 (VB.NET 3.5) </a> compativel com o <a href="http://www.iti.gov.br/legislacao/143-icp-brasil/legislacao/790-doc-icp" target="_blank">DOC-ICP-15 da ICP-Brasil</a>
