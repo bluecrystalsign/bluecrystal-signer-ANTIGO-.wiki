@@ -30,16 +30,25 @@ Existem 2 componentes importantes para o sucesso desse deploy: [[arquivo de prop
 * Veja o <a href="https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/src/Visual%20Studio%202013" target="_blank">fonte</a>
 
 **Exemplos**
-* Assinando no formato ADRB 2.1 https://github.com/bluecrystalsign/bluecrystal-signer/blob/master/v1/src/Java%20Server/bluecrystal.example.web/WebContent/index.html
-* Assinando no formato CMS/PKCS#7 (sem atributos assinados) https://github.com/bluecrystalsign/bluecrystal-signer/blob/master/v1/src/Java%20Server/bluecrystal.example.web/WebContent/upload_activexNoSP.html
+* Assinando no <a href="https://github.com/bluecrystalsign/bluecrystal-signer/blob/master/v1/src/Java%20Server/bluecrystal.example.web/WebContent/index.html" target="_blank">formato ADRB 2.1</a> compativel com o <a href="http://www.iti.gov.br/legislacao/143-icp-brasil/legislacao/790-doc-icp" target="_blank">DOC-ICP-15 da ICP-Brasil</a>
+ 
+* Assinando no <a href="https://github.com/bluecrystalsign/bluecrystal-signer/blob/master/v1/src/Java%20Server/bluecrystal.example.web/WebContent/upload_activexNoSP.html" target="_blank">formato CMS/PKCS#7 (sem atributos assinados)</a>
 
 ### Applet (MS-CAPI)
 * Suporte a qualquer navegador no Windows
 * Precisa que o Java esteja instalado no computador do usuário
 * Exige permissão para baixar 'conteúdo ativo'
 * Utiliza JNA para acesso ao MS-CAPI
-* Binario: https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/bin/client/CAPI/Applet
-* Fontes: https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/src/Java%20Applet/blucrystal.applet.capi_1
+* Baixe o <a href="https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/bin/client/CAPI/Applet" target="_blank">binário</a>
+
+* Veja o <a href="https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/src/Java%20Applet/blucrystal.applet.capi_1" target="_blank">fonte</a>
+
+**Exemplos**
+* Assinando no formato ADRB 2.1 https://github.com/bluecrystalsign/bluecrystal-signer/blob/master/v1/src/Java%20Server/bluecrystal.example.web/WebContent/index.html
+* Assinando no formato CMS/PKCS#7 (sem atributos assinados) https://github.com/bluecrystalsign/bluecrystal-signer/blob/master/v1/src/Java%20Server/bluecrystal.example.web/WebContent/upload_activexNoSP.html
+
+
+
 
 **Exemplos**
 * Assinando no formato ADRB 2.1 https://github.com/bluecrystalsign/bluecrystal-signer/blob/master/v1/src/Java%20Server/bluecrystal.example.web/WebContent/upload_java_capi.html
