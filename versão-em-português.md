@@ -14,7 +14,7 @@ Mas para acesso local aos componentes criptográficos através do navegador, voc
 ### Serviço de criação e validação de assinaturas
 * Baixe o <a href="https://github.com/bluecrystalsign/bluecrystal-signer/blob/master/v1/bin/server/" target="_blank">binário (war) do serviço (bluc.war)</a>
 
-* Baixe o <a href="https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/src/Java%20Server/bluecrystal.ws.tc_1" target="_blank">fonte do serviço</a>
+* Veja o <a href="https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/src/Java%20Server/bluecrystal.ws.tc_1" target="_blank">fonte do serviço</a>
 
 Existem 2 componentes importantes para o sucesso desse deploy: [[arquivo de propriedades]] e o [[repositório de AC]]
 
@@ -24,8 +24,10 @@ Existem 2 componentes importantes para o sucesso desse deploy: [[arquivo de prop
 * Pode ser usado sem precisar instalar Java
 * Não precisa baixar 'conteúdo ativo', pois deve ser pre instalado no computador do usuário
 * A instalação pode ser feita centralizadamente pela TI em 'silent mode'
-* Binario: https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/bin/client/CAPI/ActiveX
-* Fontes: https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/src/Visual%20Studio%202013
+
+* Baixe o <a href="https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/bin/client/CAPI/ActiveX" target="_blank">binário</a>
+
+* Veja o <a href="https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/src/Visual%20Studio%202013" target="_blank">fonte</a>
 
 **Exemplos**
 * Assinando no formato ADRB 2.1 https://github.com/bluecrystalsign/bluecrystal-signer/blob/master/v1/src/Java%20Server/bluecrystal.example.web/WebContent/index.html
