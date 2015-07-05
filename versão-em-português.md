@@ -7,7 +7,8 @@ Para utilizar o BluC você precisará implantar o serviço em seu ambiente (homo
 
 Mas para acesso local aos componentes criptográficos através do navegador, você pode escolher entre diversos componentes criptográficos: ActiveX, Applet (MS-CAPI), Applet (PKCS#11), DLL MS-CAPI (32 e 64 bits).
 
-[[Tutorial de 2 minutos]]
+# Tutorial de 2 minutos
+Se você quiser começar a usar a solução imediatamente, siga o [[tutorial de 2 minutos]]
 
 # Componentes principais  
 
