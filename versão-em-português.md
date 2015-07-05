@@ -1,7 +1,7 @@
 bem vindo ao wiki blue crystal (BluC)!
 
 # Arquitetura
-Orientado ao Serviço (SOA) seguindo a filosofia de <a href="http://martinfowler.com/articles/microservices.html"> Microservices</a>.
+Orientado ao Serviço (SOA) seguindo a filosofia de <a href="http://martinfowler.com/articles/microservices.html" target="_blank"> Microservices</a>.
 
 Para utilizar o BluC você precisará implantar o serviço em seu ambiente (homologado para rodar no Tomcat 8). OP servidor é responsável por a maior parte do processo, incluindo a manipulação dos formatos de envelopes assinados e a validação de certificados via OCSP ou LCR.
 
