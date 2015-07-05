@@ -12,7 +12,7 @@ Mas para acesso local aos componentes criptográficos através do navegador, voc
 ## Servidores
 
 ### Serviço de criação e validação de assinaturas
-* Baixe o <a href="https://github.com/bluecrystalsign/bluecrystal-signer/blob/master/v1/bin/server/bluc.war" target="_blank">binário (war) do serviço</a>
+* Baixe o <a href="https://github.com/bluecrystalsign/bluecrystal-signer/blob/master/v1/bin/server/" target="_blank">binário (war) do serviço (bluc.war)</a>
 
 * Baixe o <a href="https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/src/Java%20Server/bluecrystal.ws.tc_1" target="_blank">fonte do serviço</a>
 
