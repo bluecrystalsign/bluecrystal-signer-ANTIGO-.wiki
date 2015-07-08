@@ -71,5 +71,6 @@ Para utilizar esse Applet, deve-se instalar o <a target="_blank" href="https://w
 * Baixe o <a href="https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/bin/client/CAPI/DLL" target="_blank">binário</a>
 * Veja o <a href="#" target="_blank">fonte</a>
 
+
 **Exemplos**
 * Assinando no <a href="https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/doc/ittru%20vb%20Desktop/ittru%20exemplo%20assinar" target="_blank">formato ADRB 2.1 (VB.NET 3.5) </a> compativel com o <a href="http://www.iti.gov.br/legislacao/143-icp-brasil/legislacao/790-doc-icp" target="_blank">DOC-ICP-15 da ICP-Brasil</a>
