@@ -45,6 +45,8 @@ Existem 2 componentes importantes para o sucesso desse deploy: [[arquivo de prop
 * Baixe o <a href="https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/bin/client/CAPI/Applet" target="_blank">binário</a>
 * Veja o <a href="https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/src/Java%20Applet/blucrystal.applet.capi_1" target="_blank">fonte</a>
 
+Para utilizar esse Applet, deve-se instalar o <a target="_blank" href="https://www.microsoft.com/en-us/download/details.aspx?id=30679">Visual C++ Redistributable for Visual Studio 2012</a>
+
 **Exemplos**
 * Assinando no <a href="https://github.com/bluecrystalsign/bluecrystal-signer/blob/master/v1/src/Java%20Server/bluecrystal.example.web/WebContent/upload_java_capi.html" target="_blank">formato ADRB 2.1</a> compativel com o <a href="http://www.iti.gov.br/legislacao/143-icp-brasil/legislacao/790-doc-icp" target="_blank">DOC-ICP-15 da ICP-Brasil</a>
  
