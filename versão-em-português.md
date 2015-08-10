@@ -57,6 +57,7 @@ Para utilizar esse Applet, deve-se instalar o <a target="_blank" href="https://w
 * Precisa que o Java esteja instalado no computador do usuário
 * Exige permissão para baixar 'conteúdo ativo'
 * Exige que o caminho e nome da biblioteca PKCS#11 do token/cartão seja configurada como parâmetros do Applet.
+* Deve ser usada a biblioteca da JRE 32 bits por limitações criptográficas da 64 bits.
 
 * Baixe o <a href="https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/bin/client/PKCS11" target="_blank">binário</a>
 * Veja o <a href="https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/src/Java%20Applet/blucrystal.applet.pkcs11_1" target="_blank">fonte</a>
