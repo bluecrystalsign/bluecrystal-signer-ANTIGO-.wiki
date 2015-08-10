@@ -30,5 +30,7 @@ Instale o <a href="http://www.oracle.com/technetwork/java/javase/downloads/jdk8-
 
 <a target="_blank" href="http://www.oracle.com/technetwork/java/javase/downloads/jce8-download-2133166.html">Java Cryptography Extension (JCE) Unlimited Strength Jurisdiction Policy Files 8</a>
 
-### No Windows em lugar do Java você pode optar pelo ActiveX
+### ActiveX
+No Windows em lugar do Java você pode optar pelo ActiveX
 
+* Baixe o <a href="https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/bin/client/CAPI/ActiveX" target="_blank">binário</a>
