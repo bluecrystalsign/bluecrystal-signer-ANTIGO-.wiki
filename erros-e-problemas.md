@@ -1,8 +1,7 @@
-No Mac OSX caso você tenha o erro
+1) No Mac OSX caso você tenha o erro
 <a target="_blank" href="http://stackoverflow.com/questions/19542427/java-applet-cant-open-files-under-safari-7-mac-os-x-10-9">java.io.FileNotFoundException: * (Operation not permitted)</a>
 
-Em qualquer ambiente o erro:
-
+2) Em qualquer ambiente o erro:
 _Caused by: java.security.InvalidKeyException: Illegal key size or default parameters_**
 Significa que você não instalou as bibliotecas de criptografia forte no seu JDK.
 
