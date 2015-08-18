@@ -10,3 +10,5 @@ Significa que você não instalou as bibliotecas de criptografia forte no seu JD
 <a target="_blank" href="http://www.oracle.com/technetwork/java/javase/downloads/jce-7-download-432124.html">Java Cryptography Extension (JCE) Unlimited Strength Jurisdiction Policy Files 7</a>
 
 <a target="_blank" href="http://www.oracle.com/technetwork/java/javase/downloads/jce8-download-2133166.html">Java Cryptography Extension (JCE) Unlimited Strength Jurisdiction Policy Files 8</a>
+
+3) Como habilitar o Applet Java no Chrome: http://www.adminarsenal.com/admin-arsenal-blog/powershell-enabling-disabling-google-chrome-plugins-using-the-registry
