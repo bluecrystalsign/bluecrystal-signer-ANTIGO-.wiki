@@ -12,3 +12,5 @@ Significa que você não instalou as bibliotecas de criptografia forte no seu JD
 <a target="_blank" href="http://www.oracle.com/technetwork/java/javase/downloads/jce8-download-2133166.html">Java Cryptography Extension (JCE) Unlimited Strength Jurisdiction Policy Files 8</a>
 
 3) Como habilitar o Applet Java no Chrome: http://www.adminarsenal.com/admin-arsenal-blog/powershell-enabling-disabling-google-chrome-plugins-using-the-registry
+
+4) O apple CAPI depende do <a target="_blank" href="https://www.microsoft.com/en-us/download/details.aspx?id=30679">Visual C++ redistributal instalado na maquina</a>
